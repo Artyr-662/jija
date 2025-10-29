@@ -6,6 +6,6 @@ int main() {
         scanf("%f", &a[i]);
         s += a[i];
     }
-    printf("%.2f\n", s / 10);
+    printf("%f\n", s / 10);
     return 0;
 }

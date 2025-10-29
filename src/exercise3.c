@@ -13,7 +13,7 @@ int main(int argc, char *argv[]) {
     if (k < 0) k += 10;
     
     for(int i = 0; i < 10; i++) {
-        printf("%.0f ", a[(i - k + 10) % 10]);
+        printf("%f ", a[(i - k + 10) % 10]);
     }
     return 0;
 }

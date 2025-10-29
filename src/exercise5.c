@@ -21,7 +21,7 @@ int main() {
             for(int k = 0; k < 3; k++) {
                 r[i][j] += m1[i][k] * m2[k][j];
             }
-            printf("%.0f ", r[i][j]);
+            printf("%f ", r[i][j]);
         }
     }
     return 0;
